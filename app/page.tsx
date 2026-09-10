@@ -11,7 +11,7 @@ const Page = () => {
     <div className="grid min-h-[calc(100dvh-3.5rem)] w-full max-w-full grid-rows-[1fr_auto_1fr] px-4">
       <div className="flex flex-col items-center justify-end gap-4 pb-6 text-center">
         <Link
-          href="https://stroop.janjs.dev"
+          href="https://stroop.app"
           target="_blank"
           rel="noopener noreferrer"
         >
