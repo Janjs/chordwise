@@ -124,5 +124,5 @@ jobs:
 
       - name: Deploy Next.js to Coolify
         run: |
-          curl --request GET "${{ secrets.COOLIFY_WEBHOOK }}" \
+          curl --fail-with-body --request POST "${{ secrets.COOLIFY_WEBHOOK }}" \
             --header "Authorization: Bearer ${{ secrets.COOLIFY_TOKEN }}"
